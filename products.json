@@ -188,22 +188,6 @@
   {
     "id": 13,
     "name": {
-      "sk": "Pedro čierne pelendreky 1000g"
-    },
-    "images": [
-      "https://global.ceskecukrovinky.sk/4557-thickbox_default/pedro-cierne-pelendreky-1000g.jpg"
-    ],
-    "priceEUR": 8.12,
-    "url": "https://global.ceskecukrovinky.sk/sladke-drievko/26-pedro-cierne-pelendreky-1000g.html",
-    "cat": [
-      "úvodná_stránka",
-      "lékořice",
-      "pelendreky"
-    ]
-  },
-  {
-    "id": 14,
-    "name": {
       "sk": "Pedro volské vajcia 1000g"
     },
     "images": [
@@ -217,7 +201,7 @@
     ]
   },
   {
-    "id": 15,
+    "id": 14,
     "name": {
       "sk": "Pedro želé ovocný mix 1000g"
     },
@@ -233,7 +217,7 @@
     ]
   },
   {
-    "id": 16,
+    "id": 15,
     "name": {
       "sk": "Pedro želé medvedíky1000g"
     },
@@ -248,7 +232,7 @@
     ]
   },
   {
-    "id": 17,
+    "id": 16,
     "name": {
       "sk": "LIPO Komprimátový mix 1000g"
     },
@@ -264,7 +248,7 @@
     ]
   },
   {
-    "id": 18,
+    "id": 17,
     "name": {
       "sk": "Pedro želé hady 1000g"
     },
@@ -279,7 +263,7 @@
     ]
   },
   {
-    "id": 19,
+    "id": 18,
     "name": {
       "sk": "Pedro želé sladké dážďovky 1000g"
     },
@@ -294,7 +278,7 @@
     ]
   },
   {
-    "id": 20,
+    "id": 19,
     "name": {
       "sk": "Pedro želé kyslí červy 1000g"
     },
@@ -310,7 +294,7 @@
     ]
   },
   {
-    "id": 21,
+    "id": 20,
     "name": {
       "sk": "Hors ovocný roks 600g"
     },
@@ -325,7 +309,7 @@
     ]
   },
   {
-    "id": 22,
+    "id": 21,
     "name": {
       "sk": "Kyslé pásky dúha 1000g"
     },
@@ -342,7 +326,7 @@
     ]
   },
   {
-    "id": 23,
+    "id": 22,
     "name": {
       "sk": "Pedro dvojfarebné želé veľký medveď 1000g"
     },
@@ -357,7 +341,7 @@
     ]
   },
   {
-    "id": 24,
+    "id": 23,
     "name": {
       "sk": "Pedro cola fľaštičky 1000g"
     },
@@ -372,7 +356,7 @@
     ]
   },
   {
-    "id": 25,
+    "id": 24,
     "name": {
       "sk": "Pedro dvojfarebné želé drakula zuby 1000g"
     },
@@ -387,7 +371,7 @@
     ]
   },
   {
-    "id": 26,
+    "id": 25,
     "name": {
       "sk": "Pedro vocné želé motýle 1000g"
     },
@@ -402,7 +386,7 @@
     ]
   },
   {
-    "id": 27,
+    "id": 26,
     "name": {
       "sk": "Pedro kyslý mix  1000g"
     },
@@ -419,7 +403,7 @@
     ]
   },
   {
-    "id": 28,
+    "id": 27,
     "name": {
       "sk": "Pedro kyslá srdiečka broskyňa 1000g"
     },
@@ -435,7 +419,7 @@
     ]
   },
   {
-    "id": 29,
+    "id": 28,
     "name": {
       "sk": "Hors Kuli Kuli dúhové roksové lízanky 600g"
     },
@@ -451,7 +435,7 @@
     ]
   },
   {
-    "id": 30,
+    "id": 29,
     "name": {
       "sk": "Hors ovocné roksové lízanky 500g"
     },
@@ -467,7 +451,7 @@
     ]
   },
   {
-    "id": 31,
+    "id": 30,
     "name": {
       "sk": "Čoko kamienky 400g"
     },
@@ -483,7 +467,7 @@
     ]
   },
   {
-    "id": 32,
+    "id": 31,
     "name": {
       "sk": "Pedro Sladkého drievka Fajky - zlom 1000g"
     },
@@ -498,7 +482,7 @@
     ]
   },
   {
-    "id": 33,
+    "id": 32,
     "name": {
       "sk": "Pedro maliny a černice olejované želé - 1000g"
     },
@@ -513,7 +497,7 @@
     ]
   },
   {
-    "id": 34,
+    "id": 33,
     "name": {
       "sk": "Pedro Žabky dvojfarebné želé 1000g"
     },
@@ -528,7 +512,7 @@
     ]
   },
   {
-    "id": 35,
+    "id": 34,
     "name": {
       "sk": "Pedro Fun Burger  1000g"
     },
@@ -543,7 +527,7 @@
     ]
   },
   {
-    "id": 36,
+    "id": 35,
     "name": {
       "sk": "Komprimát 60ks x 7,5g"
     },
@@ -558,7 +542,7 @@
     ]
   },
   {
-    "id": 37,
+    "id": 36,
     "name": {
       "sk": "Fazuľa dražované želé 500g"
     },
@@ -573,7 +557,7 @@
     ]
   },
   {
-    "id": 38,
+    "id": 37,
     "name": {
       "sk": "LIPO Pelendreky v cukre 750g"
     },
@@ -589,7 +573,7 @@
     ]
   },
   {
-    "id": 39,
+    "id": 38,
     "name": {
       "sk": "Kávové hrudky v horkej čokoláde 500g"
     },
@@ -605,7 +589,7 @@
     ]
   },
   {
-    "id": 40,
+    "id": 39,
     "name": {
       "sk": "Pedro Kyslé Cola fľaštičky 1000g"
     },
@@ -621,7 +605,7 @@
     ]
   },
   {
-    "id": 41,
+    "id": 40,
     "name": {
       "sk": "Pedro Žralok - dvojfarebné želé 1000g"
     },
@@ -636,7 +620,7 @@
     ]
   },
   {
-    "id": 42,
+    "id": 41,
     "name": {
       "sk": "Pedro Banánik - jemné banánové želé 1000g"
     },
@@ -651,7 +635,7 @@
     ]
   },
   {
-    "id": 43,
+    "id": 42,
     "name": {
       "sk": "Pedro Jahodové sny - jemné  želé 1000g"
     },
@@ -666,7 +650,7 @@
     ]
   },
   {
-    "id": 44,
+    "id": 43,
     "name": {
       "sk": "Pedro Ríbezľové krúžky - kyslé želé 1000g"
     },
@@ -682,7 +666,7 @@
     ]
   },
   {
-    "id": 45,
+    "id": 44,
     "name": {
       "sk": "Pedro Mini krúžky - mixované želé 1000g"
     },
@@ -698,7 +682,7 @@
     ]
   },
   {
-    "id": 46,
+    "id": 45,
     "name": {
       "sk": "Pedro Jablko krúžky 1000g"
     },
@@ -713,7 +697,7 @@
     ]
   },
   {
-    "id": 47,
+    "id": 46,
     "name": {
       "sk": "Pedro Broskyňa krúžky 1000g"
     },
@@ -728,7 +712,7 @@
     ]
   },
   {
-    "id": 48,
+    "id": 47,
     "name": {
       "sk": "Pedro Tutti Frutti medvedík 1000g"
     },
@@ -743,7 +727,7 @@
     ]
   },
   {
-    "id": 49,
+    "id": 48,
     "name": {
       "sk": "DUO pelendreky Jahoda / Citron / Broskyňa / Limeta 900g"
     },
@@ -759,7 +743,7 @@
     ]
   },
   {
-    "id": 50,
+    "id": 49,
     "name": {
       "sk": "Hors Ovocná zmes s vitamínom C 600g"
     },
@@ -774,7 +758,7 @@
     ]
   },
   {
-    "id": 51,
+    "id": 50,
     "name": {
       "sk": "Hors KULÍCI - sladké lízatko 600g"
     },
@@ -789,7 +773,7 @@
     ]
   },
   {
-    "id": 52,
+    "id": 51,
     "name": {
       "sk": "Brigit - sojová tyčinka s kokosom 586g"
     },
@@ -804,7 +788,7 @@
     ]
   },
   {
-    "id": 53,
+    "id": 52,
     "name": {
       "sk": "SUK DUO MINI 25ks x 25g, 625g"
     },
@@ -819,7 +803,7 @@
     ]
   },
   {
-    "id": 54,
+    "id": 53,
     "name": {
       "sk": "Brusnice mix 500g"
     },
@@ -835,7 +819,7 @@
     ]
   },
   {
-    "id": 55,
+    "id": 54,
     "name": {
       "sk": "Pedro Špuntíci 1000g"
     },
@@ -850,7 +834,7 @@
     ]
   },
   {
-    "id": 56,
+    "id": 55,
     "name": {
       "sk": "Bongo banán mini 500g"
     },
@@ -865,7 +849,7 @@
     ]
   },
   {
-    "id": 57,
+    "id": 56,
     "name": {
       "sk": "Pedro KYSELÉ Pásky Tutti Frutti 1000g ( KRÁTKE KÚSKY)"
     },
@@ -881,7 +865,7 @@
     ]
   },
   {
-    "id": 58,
+    "id": 57,
     "name": {
       "sk": "CISÁRSKA ZMES 500g"
     },
@@ -896,7 +880,7 @@
     ]
   },
   {
-    "id": 59,
+    "id": 58,
     "name": {
       "sk": "ARAŠÍDY MIX 500g"
     },
@@ -912,7 +896,7 @@
     ]
   },
   {
-    "id": 60,
+    "id": 59,
     "name": {
       "sk": "Ovocné dražé"
     },
@@ -927,7 +911,7 @@
     ]
   },
   {
-    "id": 61,
+    "id": 60,
     "name": {
       "sk": "Peppermint dražé"
     },
@@ -942,7 +926,7 @@
     ]
   },
   {
-    "id": 62,
+    "id": 61,
     "name": {
       "sk": "Hors Mentol Eukalypt bonbony 600g"
     },
@@ -957,7 +941,7 @@
     ]
   },
   {
-    "id": 63,
+    "id": 62,
     "name": {
       "sk": "Hors Karamelky 600g"
     },
@@ -972,7 +956,7 @@
     ]
   },
   {
-    "id": 64,
+    "id": 63,
     "name": {
       "sk": "EXOTIC MIX 500g"
     },
@@ -988,7 +972,7 @@
     ]
   },
   {
-    "id": 65,
+    "id": 64,
     "name": {
       "sk": "Zmes MAGISTR 500g"
     },
@@ -1003,7 +987,7 @@
     ]
   },
   {
-    "id": 66,
+    "id": 65,
     "name": {
       "sk": "ČOKO OČKA 500g"
     },
@@ -1019,7 +1003,7 @@
     ]
   },
   {
-    "id": 67,
+    "id": 66,
     "name": {
       "sk": "CHIA semienka 400g"
     },
@@ -1034,7 +1018,7 @@
     ]
   },
   {
-    "id": 68,
+    "id": 67,
     "name": {
       "sk": "Zmes Neapol 500g"
     },
@@ -1049,7 +1033,7 @@
     ]
   },
   {
-    "id": 69,
+    "id": 68,
     "name": {
       "sk": "LIPO  Ovocné sladké pelendreky 1000g"
     },
@@ -1065,7 +1049,7 @@
     ]
   },
   {
-    "id": 70,
+    "id": 69,
     "name": {
       "sk": "MINIS-Snickers,Mars,Twix,Bounty,Milky way 400g"
     },
@@ -1080,7 +1064,7 @@
     ]
   },
   {
-    "id": 71,
+    "id": 70,
     "name": {
       "sk": "Mandle v mliečnej čokoláde a škoricu 450g"
     },
@@ -1096,7 +1080,7 @@
     ]
   },
   {
-    "id": 72,
+    "id": 71,
     "name": {
       "sk": "SMILIES-sušienka s karamelom 27gx 12ks"
     },
@@ -1111,7 +1095,7 @@
     ]
   },
   {
-    "id": 73,
+    "id": 72,
     "name": {
       "sk": "SMILIES - sušienka s mliečnym krémom 27gx12ks"
     },
@@ -1126,7 +1110,7 @@
     ]
   },
   {
-    "id": 74,
+    "id": 73,
     "name": {
       "sk": "Perinky s čoko. náplňou 500g"
     },
@@ -1142,7 +1126,7 @@
     ]
   },
   {
-    "id": 75,
+    "id": 74,
     "name": {
       "sk": "Pedro Tropical mix 1000g - ovocné želé"
     },
@@ -1158,7 +1142,7 @@
     ]
   },
   {
-    "id": 76,
+    "id": 75,
     "name": {
       "sk": "Cornflakes mix 500g"
     },
@@ -1174,7 +1158,7 @@
     ]
   },
   {
-    "id": 77,
+    "id": 76,
     "name": {
       "sk": "RawBar -Datlovo-arašidová tyčinka 19g x25ks"
     },
@@ -1189,7 +1173,7 @@
     ]
   },
   {
-    "id": 78,
+    "id": 77,
     "name": {
       "sk": "RawBar brusnica s mandľou 18gx20ks"
     },
@@ -1204,7 +1188,7 @@
     ]
   },
   {
-    "id": 79,
+    "id": 78,
     "name": {
       "sk": "RawBar jablko so škoricou 25ksx18g"
     },
@@ -1219,7 +1203,7 @@
     ]
   },
   {
-    "id": 80,
+    "id": 79,
     "name": {
       "sk": "AKCIA -15% (0,73 Eur vrecko)  PEDRO Duha pelendreky 80g /20ks"
     },
@@ -1235,7 +1219,7 @@
     ]
   },
   {
-    "id": 81,
+    "id": 80,
     "name": {
       "sk": "AKCIA -15% (0,73 Eur vrecko) PEDRO Jahoda pelendreky 80g/20 ks"
     },
@@ -1251,7 +1235,7 @@
     ]
   },
   {
-    "id": 82,
+    "id": 81,
     "name": {
       "sk": "AKCIA -15% (0,73 Eur vrecko) PEDRO Jablko pelendreky80g/20ks"
     },
@@ -1267,7 +1251,7 @@
     ]
   },
   {
-    "id": 83,
+    "id": 82,
     "name": {
       "sk": "AKCIA -15% (0,73 Eur vrecko) PEDRO Duha pásky 80g/20 ks"
     },
@@ -1283,7 +1267,7 @@
     ]
   },
   {
-    "id": 84,
+    "id": 83,
     "name": {
       "sk": "AKCIA-15% (0,73 Eur vrecko) PEDRO Tutti Frutti KYSELÉ pásky 80g/20ks"
     },
@@ -1299,7 +1283,7 @@
     ]
   },
   {
-    "id": 85,
+    "id": 84,
     "name": {
       "sk": "Kráľovská zmes 450g"
     },
@@ -1314,7 +1298,7 @@
     ]
   },
   {
-    "id": 86,
+    "id": 85,
     "name": {
       "sk": "Mandle v horkej čokoláde 450g"
     },
@@ -1330,7 +1314,7 @@
     ]
   },
   {
-    "id": 87,
+    "id": 86,
     "name": {
       "sk": "Proteinový suk - vanilka 500g"
     },
@@ -1345,7 +1329,7 @@
     ]
   },
   {
-    "id": 88,
+    "id": 87,
     "name": {
       "sk": "MIG 21 Protein BAR - vanilka 344g"
     },
@@ -1360,7 +1344,7 @@
     ]
   },
   {
-    "id": 89,
+    "id": 88,
     "name": {
       "sk": "MIG 21 Protein BAR - ČOKOLÁDA 344g"
     },
@@ -1376,7 +1360,7 @@
     ]
   },
   {
-    "id": 90,
+    "id": 89,
     "name": {
       "sk": "Arašidy v cukre 750g"
     },
@@ -1391,7 +1375,7 @@
     ]
   },
   {
-    "id": 91,
+    "id": 90,
     "name": {
       "sk": "Bimbo mix 400g"
     },
@@ -1407,7 +1391,7 @@
     ]
   },
   {
-    "id": 92,
+    "id": 91,
     "name": {
       "sk": "Praclíky v mliečnej čokoláde 400g"
     },
@@ -1423,7 +1407,7 @@
     ]
   },
   {
-    "id": 93,
+    "id": 92,
     "name": {
       "sk": "Lízátka z hroznového cukru 800g"
     },
@@ -1438,7 +1422,7 @@
     ]
   },
   {
-    "id": 94,
+    "id": 93,
     "name": {
       "sk": "Oblatky mliecne polomacane 600g"
     },
@@ -1453,7 +1437,7 @@
     ]
   },
   {
-    "id": 95,
+    "id": 94,
     "name": {
       "sk": "Oblátky arašidové obvodovomáčané 600g"
     },
@@ -1468,7 +1452,7 @@
     ]
   },
   {
-    "id": 96,
+    "id": 95,
     "name": {
       "sk": "Citronové oblátky polomáčené 600g"
     },
@@ -1483,7 +1467,7 @@
     ]
   },
   {
-    "id": 97,
+    "id": 96,
     "name": {
       "sk": "Arašídové oblátky polomáčené 600g"
     },
@@ -1498,7 +1482,7 @@
     ]
   },
   {
-    "id": 98,
+    "id": 97,
     "name": {
       "sk": "Brusnica Klikva 400g"
     },
@@ -1513,7 +1497,7 @@
     ]
   },
   {
-    "id": 99,
+    "id": 98,
     "name": {
       "sk": "Banán sušený 400g"
     },
@@ -1528,7 +1512,7 @@
     ]
   },
   {
-    "id": 100,
+    "id": 99,
     "name": {
       "sk": "Ananás sušený - plátky 400g"
     },
@@ -1543,7 +1527,7 @@
     ]
   },
   {
-    "id": 101,
+    "id": 100,
     "name": {
       "sk": "Želé medvedíky 1000g"
     },
@@ -1555,6 +1539,21 @@
     "cat": [
       "úvodná_stránka",
       "zele"
+    ]
+  },
+  {
+    "id": 101,
+    "name": {
+      "sk": "Kakaové venčeky AKCIA 700g"
+    },
+    "images": [
+      "https://global.ceskecukrovinky.sk/5443-thickbox_default/kakaove-venceky-akcia-700g.jpg"
+    ],
+    "priceEUR": 6.1,
+    "url": "https://global.ceskecukrovinky.sk/oblatky/117-kakaove-venceky-akcia-700g.html",
+    "cat": [
+      "úvodná_stránka",
+      "oplatky"
     ]
   },
   {
